@@ -1,3 +1,101 @@
+Party Menu App
+
+
+This project is a React.js based Food Menu Application.
+It allows users to browse dishes, filter by category, search dishes, view ingredients, and create their own party menu.
+
+
+
+ Features
+
+ Dish listing with category tabs (Starter, Main Course, Dessert, Sides).
+
+Search functionality to find dishes by name.
+
+ Filters for Veg / Non-Veg dishes.
+
+ Add dishes to summary list.
+
+Remove dishes from summary.
+
+Show ingredients (with "View More" and "Show Less").
+
+Separate Ingredient detail page.
+
+Mobile responsive design.
+
+
+
+Tech Stack
+
+React.js (Frontend)
+
+React Router DOM (Navigation)
+
+CSS (Styling)
+
+Mock JSON Data (Dish list)
+
+
+
+
+Installation & Setup
+
+
+Clone the repository:
+
+https://github.com/vicky848/TheChefkart-Assignment.git
+
+cd party-menu-app
+
+Install dependencies:
+
+npm install 
+
+
+Start the project:
+
+npm start 
+
+Open in browser:
+
+http://localhost:3000
+
+
+Screens Implemented
+
+Dish Listing Page
+
+Tabs for Starter / Main Course / Dessert / Sides
+
+Search + Veg/NonVeg filter
+
+Add dishes
+
+Ingredients preview + View More / Show Less
+
+Summary Section
+
+Shows total selected dishes
+
+Remove option available
+
+Continue button
+
+Ingredient Detail Page
+
+Shows dish details with full ingredient list
+
+Back button to menu
+
+Future Improvements
+
+Add API for real dishes
+
+Add quantity selection
+
+Add checkout page
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).

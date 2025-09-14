@@ -1,0 +1,19 @@
+.dish-list-ul-containert{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+
+@media (max-width: 768px) {
+    .dish-list-ul-containert {
+        gap: 15px;   
+    }
+}
+@media (max-width: 480px) {
+    .dish-list-ul-containert {
+        flex-direction: column;
+        align-items: center;
+    }
+}
